@@ -1,8 +1,8 @@
 {
-  "latest_version": "3.0.0",
-  "download_url": "https://github.com/hallo-satria/safara_print-releases/releases/download/v3.0.0/safara_print_v3.0.0.exe",
-  "sha256": "e31f41b6a3a1e7bfef01402369bc6dd00708ef7751e8ebce7c4d49146b1fa380",
+  "latest_version": "3.0.1",
+  "download_url": "https://github.com/hallo-satria/safara_print-releases/releases/download/v3.0.1/safara_print_v3.0.1.exe",
+  "sha256": "44506e88aae796751e65af5f228409555386e12bc0f7fdaf8b9aacf8928e9c26",
   "release_notes": [
-    "Perbaikan dan peningkatan"
+    "Penambahan Pengaturan Jendela Print Hub Tampil/Tidak Tampil Ketika Komputer Baru Menyala."
   ]
 }
